@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="./logo.png" width="160" alt="GaliBank Logo">
+</p>
+
 # GaliBank (NAT9481)
 
 **We Build. We Grow. We Provide Liquidity.**
@@ -18,6 +22,8 @@ GaliBank is an independent community token built on BNB Smart Chain, focused on 
 - [Official Website](https://www.galibankonline.org/en)
 - [Whitepaper v1.2 — Review Draft](https://15f545b4-8564-40dc-bee0-ad4f50ed49a2.usrfiles.com/ugd/15f545_d4d8e81daf5f48268370f741d9b39122.pdf)
 - [Roadmap 2026–2027](https://www.galibankonline.org/en/roadmap)
+- [Download Whitepaper v1.2 from GitHub](./GaliBank_NAT9481_Whitepaper_v1.2.pdf)
+
 - [Mission 1000](https://www.galibankonline.org/en/mission-1000)
 
 ## Blockchain and Market Data
